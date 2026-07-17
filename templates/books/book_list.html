@@ -1,0 +1,9 @@
+{%extends 'base.html'%}
+{%block content%}
+
+{%for book in books%}
+<a href="{%url 'book_detail' book.pk %}" class="text-decoration-none text-dark">
+    {{ book.title }}<br>
+</a>
+{%endfor%}
+{%endblock%}

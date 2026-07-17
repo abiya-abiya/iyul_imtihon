@@ -1,0 +1,28 @@
+{%extends 'base.html'%}
+{%block content%}
+{{book.title}}
+{{book.author}}
+{{book.description}}
+{{book.isbn}}
+{{book.genre}}
+{{book.price}}
+{{book.pages}}
+{{book.published_date}}
+{% if book.cover %}
+<img src="{{book.cover.url}}"
+                     class="card-img-top"
+                     style="height:230px;object-fit:contain;">
+{% endif %}
+{{book.in_stock}}
+{{book.created_at}}
+{{book.updated_at}}
+
+<a href = "{%url 'book_form'%}">
+    Edit Book
+</a>
+
+<a href = "{%url 'delete_book' book.pk %}">
+    Delete Book
+</a>
+
+{%endblock%}

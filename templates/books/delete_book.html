@@ -1,0 +1,11 @@
+{%extends 'base.html'%}
+{%block content%}
+<p>Siz rostan ham <b>{{ book.title }}</b>ni o'chirmoqchimisiz</p>
+<form method="post">
+    {% csrf_token %}
+
+    <button type= "submit">Yes </button>
+</form>
+
+
+{%endblock%}
